@@ -63,7 +63,7 @@
     <key>NSLocationWhenInUseUsageDescription</key>
     <string>Ứng dụng cần quyền truy cập vị trí của bạn để hiển thị địa chỉ hiện tại</string>
     <key>GoogleMapsApiKey</key>
-    <string>AIzaSyADmymvFSG6kBAwbb0EkZWgwPwmRYiUCnY</string>
+    <string>YOUR_API_KEY</string>
     <key>UIRequiresFullScreen</key>
     <false/>
     <key>UIStatusBarStyle</key>
